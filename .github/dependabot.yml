@@ -26,4 +26,5 @@ updates:
     groups:
       github-codeql:
         patterns:
-          - github/codeql-action
+          - "github/codeql-action"
+          - "github/codeql-action/*"

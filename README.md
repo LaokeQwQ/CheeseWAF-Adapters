@@ -44,7 +44,7 @@ The public repository contains the two README files, source code, and runnable i
 
 ## Quick start
 
-Requirements: Go 1.26.6 or newer.
+Requirements: Go 1.26.12 or newer.
 
     go test ./...
     go run ./cmd/adapterd --listen 127.0.0.1:9080 --core-url http://127.0.0.1:8080
